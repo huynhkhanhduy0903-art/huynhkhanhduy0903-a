@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#3b2922">
+  <meta name="description" content="Kí ức thời niên thiếu – nơi lưu giữ những năm tháng lớp 10, 11 và 12.">
+  <title>Kí ức thời niên thiếu | Thanh xuân lớp 12</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="nenhatgiay" aria-hidden="true"></div>
+
+  <header class="thanhdautrang" id="top">
+    <a class="thuonghieu" href="#top" aria-label="Về đầu trang">
+      <span class="bieutuongthuonghieu">K</span>
+      <span class="tenthuonghieu">SỔ LƯU BÚT <small>— KÝ ỨC CỦA CHÚNG TA —</small></span>
+    </a>
+    <button class="nutmenu" id="menuToggle" aria-label="Mở menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="thanhdieuhuong" id="mainNav">
+      <a href="#hanh-trinh"> Hành trình</a>
+      <a href="lop10.html">Lớp 10</a>
+      <a href="lop11.html">Lớp 11</a>
+      <a href="lop12.html">Lớp 12</a>
+      <a href="#lien-he"> Người lưu giữ</a>
+      <div class="trinhphatnhac" id="musicPlayer">
+        <button class="nutphatnhac" id="musicToggle" type="button" aria-label="Phát nhạc" aria-pressed="false">
+          <span class="bieutuongnhac" id="musicToggleIcon">▶</span>
+          <span id="musicToggleText">NGHE NHẠC</span>
+        </button>
+        <label class="anvanban" for="musicSelect">Chọn bài hát</label>
+        <select id="musicSelect" class="chonbaihat" aria-label="Chọn bài hát">
+          <option value="0">01 · Người gieo mầm xanh </option>
+          <option value="1">02 · Có hẹn với thanh xuân </option>
+          <option value="2">03 · Vung kí ức </option>
+        </select>
+        <audio id="memoryAudio" preload="none"></audio>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="anhbia" aria-label="Giới thiệu">
+           <img class="anhnenbia" src="images/4hinhlop12.jpg" alt="Khoảnh khắc thanh xuân của chúng ta">
+      <div class="lopphuto"></div>
+      <div class="noidungbia">
+        <p class="donggioithieu"><span></span> ALBUM THANH XUÂN · 2026 — 2027 <span></span></p>
+        <h1>Kí ức thời<br><em>niên thiếu</em></h1>
+        <p class="khauhiu">“Tạm biệt để bắt đầu, giữ lại để không quên.”</p>
+        <a  class="nuthanhdong" href="#hanh-trinh">Mở trang kí ức <span>↓</span></a>
+      </div>
+      <div class="chuthichbia">Một thời áo trắng — một đời nhớ thương</div>
+    </section>
+
+    <section class="gioithieu khungnoidung" id="hanh-trinh">
+      <div class="nhandeumuc">LỜI MỞ ĐẦU <span>01 / 03</span></div>
+      <div class="luoigioithieu">
+        <div>
+          <h2>Có những năm tháng<br><em>chỉ đi qua một lần.</em></h2>
+        </div>
+        <div class="doangioithieu">
+          <p class="ghichu-noibat">Ta từng nghĩ những ngày đến lớp sẽ dài thật dài. Cho đến một ngày, tiếng trống trường bỗng hóa thành thanh âm của hoài niệm, hàng ghế đá thành nơi cất giữ bí mật, và những gương mặt thân quen trở thành điều ta muốn gặp lại nhất.</p>
+          <p class="chuviettay">Vậy nên, hãy cùng lật lại cuốn sổ này nhé.</p>
+        </div>
+      </div>
+      <div class="thanhchuong" aria-label="Chọn năm học">
+        <a href="lop10.html"><b>10</b><span>Những ngày đầu</span></a>
+        <i></i>
+        <a href="lop11.html"><b>11</b><span>Ngày xanh rực rỡ</span></a>
+        <i></i>
+        <a href="lop12.html"><b>12</b><span>Những ngày đém ngược</span></a>
+      </div>
+    </section>
+
+    <section class="loiket khungnoidung">
+      <div class="duongke"><span>✳</span></div>
+      <p class="nhandeumuc">LỜI NHẮN GỬI TƯƠNG LAI</p>
+      <h2>Rồi chúng ta sẽ lớn,<br><em>nhưng xin đừng quên đã từng.</em></h2>
+      <p class="duongke">Cảm ơn vì đã cùng nhau đi qua những tháng ngày áo trắng. Cảm ơn những người thầy, người cô đã kiên nhẫn dìu dắt; cảm ơn bạn bè đã biến một mái trường thành miền kí ức. Chặng đường phía trước đang chờ — mang theo những điều đẹp đẽ này nhé.</p>
+      <a  class="nuthanhdong" href="nhom5.html">↑ <span>VỀ ĐẦU TRANG</span></a>
+    </section>
+  </main>
+
+  <footer class="chantrang" id="lien-he">
+    <div class="noidungchantrang">
+      <div class="tieudechantrang">
+        <span class="bieutuongchantrang">K</span>
+        <div><p class="nhandeumuc">NGƯỜI LƯU GIỮ KÍ ỨC</p><h2>Kí ức thời niên thiếu</h2></div>
+      </div>
+      <div class="thongtinlienhe">
+        <p><span>Người thực hiện</span><b>NHÓM 5:"Bát" cơm này mặn</b></p>
+        <p><span>Lớp</span><b>12A8</b></p>
+        <p><span>Email / Liên hệ</span><b>nhomfive@gmail.com</b></p>
+        <p><span>Niên khóa</span><b>2026-2027</b></p>
+      </div>
+      <div class="cuoichantrang">
+        <span>© 2026 · LƯU GIỮ NHỮNG ĐIỀU ĐẸP ĐẼ</span>
+        <a href="#hanh-trinh">KỈ NIỆM 3 NĂM ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="nutlendau" id="floatingTop" aria-label="Về đầu trang">↑</button>
+  <div class="hopxemanh" id="hopxemanh" aria-hidden="true">
+    <button class="nutdonganh" id="lightboxClose" aria-label="Đóng ảnh">×</button>
+    <button class="anhtruoc" id="lightboxPrev" aria-label="Ảnh trước">‹</button>
+    <figure><img id="lightboxImage" src="" alt=""><figcaption id="lightboxCaption"></figcaption></figure>
+    <button class="anhsau" id="lightboxNext" aria-label="Ảnh tiếp theo">›</button>
+  </div>
+
+  <!-- Trình phát nhạc: thay 3 chỗ (nhạc cần dẫn) bằng đường dẫn file .mp3 của bạn. -->
+  <script src="script.js" defer></script>
+</body>
+</html>
